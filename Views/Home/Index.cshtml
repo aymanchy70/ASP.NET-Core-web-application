@@ -1,0 +1,120 @@
+﻿@{
+    ViewData["Title"] = "Home - FragranceHub";
+}
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <p class="hero-subtitle"><i class=""></i> Discover Premium Fragrances</p>
+        <h1>Welcome to FragranceHub</h1>
+        <p class="lead">Explore our exclusive collection of the finest perfumes from around the world. Elegance, luxury, and sophistication in every bottle.</p>
+        <a asp-controller="Product" asp-action="Index" class="btn btn-primary btn-lg">
+            <i class="fas fa-bottle-droplet"></i> Shop Now
+        </a>
+    </div>
+</section>
+
+
+@if (User.Identity?.IsAuthenticated ?? false)
+{
+    @await Component.InvokeAsync("RecentOrders")
+    @await Component.InvokeAsync("SalesStatistics")
+    @await Component.InvokeAsync("TopProducts")
+
+
+
+    <!-- Featured Section -->
+    <section style="background-color: var(--light-cream); padding: 60px 0; margin-top: 40px;">
+        <div class="container">
+            <div class="section-title">
+                <h2><i class=""></i> Explore Our Perfumes</h2>
+            </div>
+            <p style="font-size: 1.1rem; color: #696; margin-bottom: 3rem; text-align: center;">
+                Discover our carefully curated collection of premium fragrances for every mood and occasion
+            </p>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center" style="border: 2px solid var(--primary-gold);">
+                        <div class="card-body">
+                            <i class="fas fa-flask-vial" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                            <h4 class="card-title">Premium Selection</h4>
+                            <p class="card-text">Hand-picked perfumes from the world's finest fragrance houses</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center" style="border: 2px solid var(--primary-gold);">
+                        <div class="card-body">
+                            <i class="fas fa-certificate" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                            <h4 class="card-title">Authentic & Verified</h4>
+                            <p class="card-text">100% genuine products guaranteed with authenticity certificates</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 text-center" style="border: 2px solid var(--primary-gold);">
+                        <div class="card-body">
+                            <i class="fas fa-shipping-fast" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                            <h4 class="card-title">Fast Delivery</h4>
+                            <p class="card-text">Quick and secure shipping to your doorstep</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a asp-controller="Product" asp-action="Index" class="btn btn-primary btn-lg">
+                    <i class="fas fa-bottle-droplet"></i> Explore All Perfumes
+                </a>
+            </div>
+        </div>
+    </section>
+}
+else
+{
+    <!-- Login Prompt Section -->
+    <section class="hero-section" style="padding: 60px 0;">
+        <div class="container">
+            <div style="background: rgb(197, 247, 107); padding: 3rem; border-radius: 1rem; max-width: 600px; margin: 0 auto;">
+                <h2 style="color: var(--primary-dark); margin-bottom: 1rem; text-align: center;">
+                    <i class="fas fa-lock" style="color: var(--primary-gold);"></i> Join FragranceHub
+                </h2>
+                <p style="color: #666; font-size: 1.1rem; text-align: center; margin-bottom: 2rem;">
+                    Sign in or create an account to explore our exclusive collection of premium perfumes and manage your orders.
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-primary btn-lg">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </a>
+                    <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-user-plus"></i> Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Sections -->
+    <section style="padding: 60px 0; background-color: #f9f6f3;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 text-center">
+                    <i class="fas fa-crown" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                    <h4 class="text-primary-dark">Luxury Perfumes</h4>
+                    <p style="color: #666;">Discover premium fragrances from top international brands</p>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <i class="fas fa-shield-alt" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                    <h4 class="text-primary-dark">100% Authentic</h4>
+                    <p style="color: #666;">Every product is verified and guaranteed authentic</p>
+                </div>
+                <div class="col-md-4 mb-4 text-center">
+                    <i class="fas fa-headset" style="font-size: 3rem; color: var(--primary-gold); margin-bottom: 1rem;"></i>
+                    <h4 class="text-primary-dark">Expert Support</h4>
+                    <p style="color: #666;">Our team is here to help you find your perfect fragrance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+}

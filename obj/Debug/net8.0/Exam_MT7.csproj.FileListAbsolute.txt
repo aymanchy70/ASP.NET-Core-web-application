@@ -1,0 +1,1395 @@
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+D:\Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+D:\Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+D:\Exam_MT7\bin\Debug\net8.0\appsettings.json
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+D:\Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+D:\Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+D:\Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+D:\Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+D:\Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+D:\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+D:\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+D:\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+D:\Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+D:\Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+D:\Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\appsettings.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+I:\Abu Sufian R-67\09_Core MVC\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\appsettings.json
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\1291383_MT07_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+D:\1291383_MT07_Moin\Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\appsettings.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+C:\Users\USER\Downloads\1291383_MT7_Moin\Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\appsettings.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+E:\aymanchy14\Exam_MT7\Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\appsettings.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+I:\ayman_R67\09_Core_MVC\Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\appsettings.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+I:\ayman_R67\09_Core_MVC\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\appsettings.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+E:\aymanchy14\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\appsettings.Development.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\appsettings.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.endpoints.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.staticwebassets.runtime.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.exe
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.deps.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.runtimeconfig.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Exam_MT7.pdb
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Azure.Core.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Azure.Identity.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Humanizer.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.Internal.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.UI.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Embedded.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Core.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Identity.Stores.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.ClientModel.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.CodeDom.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Memory.Data.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.AssemblyReference.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.GeneratedMSBuildEditorConfig.editorconfig
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfoInputs.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.AssemblyInfo.cs
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.CoreCompileInputs.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cs
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.MvcApplicationPartsAssemblyInfo.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.RazorAssemblyInfo.cs
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\bundle\Exam_MT7.styles.css
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\scopedcss\projectbundle\Exam_MT7.bundle.scp.css
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.development.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.csproj.Up2Date
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\refint\Exam_MT7.dll
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.pdb
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\Exam_MT7.genruntimeconfig.cache
+E:\BISWE ISDB R_67\14291362_Ayman_Exam_MT7\14291362_Ayman_Exam_MT7\obj\Debug\net8.0\ref\Exam_MT7.dll
